@@ -81,15 +81,6 @@ Combines automated checks and server-side tooling to promote safer, more resilie
 
 ---
 
-<h2 align="center">Stats</h2>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Chetna-191&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=2DD4BF&text_color=E2E8F0" height="170" alt="Chetna-191 GitHub Stats" />
-  <img src="https://streak-stats.demolab.com?user=Chetna-191&hide_border=true&background=0D1117&ring=A78BFA&fire=2DD4BF&currStreakLabel=A78BFA&sideLabels=E2E8F0&currStreakNum=2DD4BF&sideNums=E2E8F0&dates=94A3B8" height="170" alt="Chetna-191 GitHub Streak" />
-</p>
-
----
-
 <div align="center">
 
 <p align="center">
